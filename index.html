@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harrison T. Barrow III | Criminal Defense Attorney | Cape Cod &amp; Barnstable County, MA</title>
+  <meta name="description" content="Harrison T. Barrow III is a Cape Cod criminal defense attorney with a 90%+ trial success rate. Serving Barnstable County, Southeast Massachusetts, and all of the Cape for OUI, drug charges, and serious criminal matters. Call 508-945-1400." />
+  <meta name="keywords" content="Cape Cod criminal defense attorney, OUI lawyer Barnstable, drug trafficking defense Cape Cod, DUI attorney Hyannis, criminal lawyer Barnstable County, Harrison Barrow attorney" />
+  <meta property="og:title" content="Harrison T. Barrow III | Criminal Defense Attorney | Cape Cod, MA" />
+  <meta property="og:description" content="A third-generation attorney and second-generation Massachusetts criminal defense lawyer serving Cape Cod and Southeast Massachusetts." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:    #162038;
+      --navy-mid:#1e2e52;
+      --navy-lt: #253664;
+      --cream:   #f4ede0;
+      --cream-dk:#e8dece;
+      --gold:    #b8902a;
+      --gold-lt: #d4a93a;
+      --slate:   #5c6b84;
+      --white:   #ffffff;
+      --text:    #1a1a1a;
+
+      --serif-display: 'Cormorant Garamond', Georgia, serif;
+      --serif-body:    'Libre Baskerville', Georgia, serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--serif-body);
+      color: var(--text);
+      background: var(--cream);
+      overflow-x: hidden;
+    }
+
+    /* ── UTILITY ── */
+    .gold-rule {
+      display: block;
+      width: 48px;
+      height: 2px;
+      background: var(--gold);
+      margin: 1rem 0 1.5rem;
+    }
+    .gold-rule.center { margin-left: auto; margin-right: auto; }
+
+    .section-label {
+      font-family: var(--serif-display);
+      font-weight: 400;
+      font-size: 0.75rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(22, 32, 56, 0.97);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 3rem;
+      height: 68px;
+      border-bottom: 1px solid rgba(184,144,42,0.3);
+    }
+
+    .nav-brand {
+      font-family: var(--serif-display);
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--cream);
+      letter-spacing: 0.03em;
+      text-decoration: none;
+      line-height: 1.3;
+    }
+    .nav-brand span {
+      display: block;
+      font-weight: 300;
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2.5rem;
+      list-style: none;
+    }
+    .nav-links a {
+      font-family: var(--serif-display);
+      font-size: 0.85rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(244,237,224,0.8);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--gold-lt); }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--gold);
+      color: var(--navy) !important;
+      font-weight: 700 !important;
+      padding: 0.55rem 1.2rem;
+      border-radius: 2px;
+      transition: background 0.2s !important;
+      letter-spacing: 0.06em !important;
+      text-transform: none !important;
+    }
+    .nav-cta:hover { background: var(--gold-lt) !important; color: var(--navy) !important; }
+    .nav-cta svg { flex-shrink: 0; }
+
+    /* ── HERO ── */
+    #hero {
+      min-height: 100vh;
+      background: var(--navy);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 120px 0 80px;
+      overflow: hidden;
+    }
+
+    /* Subtle nautical rope texture overlay */
+    #hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 70% 40%, rgba(184,144,42,0.07) 0%, transparent 60%),
+        radial-gradient(circle at 10% 80%, rgba(37,54,100,0.8) 0%, transparent 50%);
+      pointer-events: none;
+    }
+
+    /* Large decorative ampersand / letterform */
+    #hero::after {
+      content: 'III';
+      position: absolute;
+      right: -1rem;
+      bottom: -2rem;
+      font-family: var(--serif-display);
+      font-size: clamp(18rem, 28vw, 36rem);
+      font-weight: 300;
+      color: rgba(255,255,255,0.025);
+      line-height: 1;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 3rem;
+    }
+
+    .hero-eyebrow {
+      font-family: var(--serif-display);
+      font-size: 0.8rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      animation: fadeUp 0.8s ease both;
+    }
+
+    .hero-name {
+      font-family: var(--serif-display);
+      font-size: clamp(3.2rem, 7vw, 7rem);
+      font-weight: 300;
+      color: var(--cream);
+      line-height: 1.0;
+      letter-spacing: -0.01em;
+      animation: fadeUp 0.9s 0.1s ease both;
+    }
+    .hero-name strong {
+      font-weight: 600;
+      display: block;
+      font-style: italic;
+    }
+
+    .hero-tagline {
+      font-family: var(--serif-display);
+      font-size: clamp(1.1rem, 2.2vw, 1.65rem);
+      font-weight: 400;
+      font-style: italic;
+      color: rgba(244,237,224,0.75);
+      margin-top: 1.5rem;
+      max-width: 640px;
+      line-height: 1.5;
+      animation: fadeUp 1s 0.2s ease both;
+    }
+
+    .hero-divider {
+      width: 64px;
+      height: 1px;
+      background: var(--gold);
+      margin: 2.5rem 0;
+      animation: fadeUp 1s 0.3s ease both;
+    }
+
+    .hero-subtext {
+      font-size: 0.9rem;
+      color: rgba(244,237,224,0.6);
+      letter-spacing: 0.05em;
+      line-height: 1.7;
+      max-width: 560px;
+      animation: fadeUp 1s 0.35s ease both;
+    }
+
+    .hero-ctas {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      margin-top: 2.5rem;
+      animation: fadeUp 1s 0.45s ease both;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--gold);
+      color: var(--navy);
+      font-family: var(--serif-body);
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 1rem 2rem;
+      text-decoration: none;
+      border-radius: 2px;
+      transition: background 0.2s, transform 0.15s;
+      box-shadow: 0 4px 20px rgba(184,144,42,0.35);
+    }
+    .btn-primary:hover { background: var(--gold-lt); transform: translateY(-1px); }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: transparent;
+      color: var(--cream);
+      font-family: var(--serif-display);
+      font-size: 0.85rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 1rem 1.5rem;
+      text-decoration: none;
+      border: 1px solid rgba(244,237,224,0.3);
+      border-radius: 2px;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .btn-secondary:hover { border-color: var(--gold); color: var(--gold-lt); }
+
+    /* ── TRUST BAR ── */
+    #trust {
+      background: var(--cream-dk);
+      border-top: 1px solid rgba(22,32,56,0.1);
+      border-bottom: 3px solid var(--navy);
+      padding: 1.4rem 3rem;
+    }
+
+    .trust-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-family: var(--serif-display);
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--navy-mid);
+    }
+    .trust-item svg { color: var(--gold); flex-shrink: 0; }
+
+    .trust-sep {
+      width: 1px;
+      height: 28px;
+      background: rgba(22,32,56,0.15);
+    }
+
+    /* ── SECTIONS COMMON ── */
+    section { scroll-margin-top: 68px; }
+
+    .section-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 3rem;
+    }
+
+    /* ── ABOUT ── */
+    #about {
+      padding: 7rem 0;
+      background: var(--cream);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: start;
+    }
+
+    .about-photo-wrap {
+      position: relative;
+    }
+
+    .about-photo-frame {
+      width: 100%;
+      aspect-ratio: 3/4;
+      background: var(--navy-mid);
+      border-radius: 2px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Photo placeholder with initials */
+    .about-photo-frame::before { display: none; }
+    .about-photo-frame img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .photo-initials { display: none; }
+
+    /* Gold accent border offset */
+    .about-photo-wrap::after {
+      content: '';
+      position: absolute;
+      top: 1.2rem;
+      left: -1.2rem;
+      right: 1.2rem;
+      bottom: -1.2rem;
+      border: 2px solid var(--gold);
+      border-radius: 2px;
+      z-index: -1;
+    }
+
+    .about-content {}
+
+    .about-content h2 {
+      font-family: var(--serif-display);
+      font-size: clamp(2.2rem, 3.5vw, 3.2rem);
+      font-weight: 500;
+      color: var(--navy);
+      line-height: 1.15;
+    }
+    .about-content h2 em { font-style: italic; font-weight: 300; }
+
+    .about-content p {
+      font-size: 0.975rem;
+      line-height: 1.85;
+      color: #3a3a3a;
+      margin-bottom: 1.2rem;
+    }
+
+    .credential-list {
+      list-style: none;
+      margin: 2rem 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem 1.5rem;
+    }
+    .credential-list li {
+      font-family: var(--serif-display);
+      font-size: 0.85rem;
+      letter-spacing: 0.04em;
+      color: var(--navy-mid);
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      line-height: 1.4;
+    }
+    .credential-list li::before {
+      content: '▪';
+      color: var(--gold);
+      flex-shrink: 0;
+      margin-top: 0.05rem;
+    }
+
+    /* ── PRACTICE AREAS ── */
+    #practice {
+      padding: 7rem 0;
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+    }
+    #practice::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 80% 0%, rgba(184,144,42,0.06) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    #practice .section-label { color: var(--gold); }
+
+    #practice h2 {
+      font-family: var(--serif-display);
+      font-size: clamp(2.2rem, 4vw, 3.5rem);
+      font-weight: 400;
+      color: var(--cream);
+      margin-bottom: 0.5rem;
+      line-height: 1.2;
+    }
+    #practice .section-intro {
+      font-size: 0.95rem;
+      color: rgba(244,237,224,0.6);
+      max-width: 560px;
+      line-height: 1.8;
+      margin-bottom: 3.5rem;
+    }
+
+    .practice-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .practice-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(244,237,224,0.08);
+      border-radius: 2px;
+      padding: 2.2rem;
+      transition: background 0.25s, border-color 0.25s, transform 0.2s;
+      position: relative;
+      overflow: hidden;
+    }
+    .practice-card:hover {
+      background: rgba(255,255,255,0.07);
+      border-color: rgba(184,144,42,0.35);
+      transform: translateY(-3px);
+    }
+    .practice-card.featured {
+      grid-column: span 1;
+      border-color: rgba(184,144,42,0.4);
+      background: rgba(184,144,42,0.06);
+    }
+    .practice-card.featured-large {
+      grid-column: span 2;
+      border-color: rgba(184,144,42,0.5);
+      background: rgba(184,144,42,0.08);
+    }
+
+    .practice-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(184,144,42,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.2rem;
+    }
+    .practice-icon svg { color: var(--gold); }
+
+    .practice-card h3 {
+      font-family: var(--serif-display);
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--cream);
+      margin-bottom: 0.75rem;
+      line-height: 1.25;
+    }
+    .practice-card p {
+      font-size: 0.875rem;
+      color: rgba(244,237,224,0.6);
+      line-height: 1.75;
+    }
+
+    .practice-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 1.2rem;
+    }
+    .practice-tag {
+      font-family: var(--serif-display);
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: rgba(184,144,42,0.12);
+      border: 1px solid rgba(184,144,42,0.25);
+      padding: 0.25rem 0.65rem;
+      border-radius: 2px;
+    }
+
+    /* ── DIFFERENTIATORS ── */
+    #why {
+      padding: 7rem 0;
+      background: var(--cream-dk);
+    }
+
+    #why h2 {
+      font-family: var(--serif-display);
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      font-weight: 500;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+      margin-top: 3.5rem;
+    }
+
+    .why-card {
+      padding: 2rem 0;
+      border-top: 2px solid var(--navy);
+    }
+    .why-stat {
+      font-family: var(--serif-display);
+      font-size: 3.5rem;
+      font-weight: 300;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 0.4rem;
+    }
+    .why-label {
+      font-family: var(--serif-display);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 0.6rem;
+    }
+    .why-desc {
+      font-size: 0.85rem;
+      line-height: 1.7;
+      color: var(--slate);
+    }
+
+    /* ── OF COUNSEL ── */
+    #of-counsel {
+      padding: 6rem 0;
+      background: var(--navy-lt);
+    }
+
+    .oc-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 3rem;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    #of-counsel .section-label { color: var(--gold); }
+
+    #of-counsel h2 {
+      font-family: var(--serif-display);
+      font-size: clamp(1.9rem, 3vw, 2.8rem);
+      font-weight: 400;
+      color: var(--cream);
+      line-height: 1.25;
+      margin: 0.5rem 0 1.2rem;
+    }
+
+    #of-counsel p {
+      font-size: 0.93rem;
+      color: rgba(244,237,224,0.7);
+      line-height: 1.85;
+      margin-bottom: 1rem;
+    }
+
+    .oc-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(184,144,42,0.3);
+      border-radius: 2px;
+      padding: 2.5rem;
+    }
+    .oc-card-logo {
+      font-family: var(--serif-display);
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--cream);
+      letter-spacing: 0.03em;
+      margin-bottom: 0.3rem;
+    }
+    .oc-card-sub {
+      font-family: var(--serif-display);
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+    }
+    .oc-card p {
+      font-size: 0.875rem;
+      color: rgba(244,237,224,0.6);
+      line-height: 1.75;
+      margin-bottom: 1.2rem;
+    }
+    .oc-card a {
+      font-family: var(--serif-display);
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(184,144,42,0.4);
+      padding-bottom: 0.1rem;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .oc-card a:hover { color: var(--gold-lt); border-color: var(--gold-lt); }
+
+    /* ── SERVICE AREA ── */
+    #service-area {
+      padding: 5rem 0;
+      background: var(--cream);
+    }
+
+    #service-area h2 {
+      font-family: var(--serif-display);
+      font-size: clamp(2rem, 3vw, 2.8rem);
+      font-weight: 500;
+      color: var(--navy);
+      margin-bottom: 0.5rem;
+    }
+    #service-area .section-intro {
+      font-size: 0.93rem;
+      color: var(--slate);
+      max-width: 560px;
+      line-height: 1.8;
+      margin-bottom: 3rem;
+    }
+
+    .courts-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.2rem;
+    }
+
+    .court-item {
+      background: var(--cream-dk);
+      border-left: 3px solid var(--gold);
+      padding: 1.2rem 1.5rem;
+      border-radius: 0 2px 2px 0;
+    }
+    .court-name {
+      font-family: var(--serif-display);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 0.2rem;
+    }
+    .court-note {
+      font-size: 0.78rem;
+      color: var(--slate);
+      letter-spacing: 0.03em;
+    }
+
+    /* ── CTA STRIP ── */
+    #cta {
+      padding: 6rem 0;
+      background: var(--gold);
+      text-align: center;
+    }
+
+    #cta .section-label {
+      color: rgba(22,32,56,0.65);
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    #cta h2 {
+      font-family: var(--serif-display);
+      font-size: clamp(2.5rem, 5vw, 4.5rem);
+      font-weight: 300;
+      color: var(--navy);
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+    }
+    #cta h2 strong { font-weight: 700; }
+
+    #cta p {
+      font-size: 1rem;
+      color: rgba(22,32,56,0.7);
+      max-width: 520px;
+      margin: 0 auto 2.5rem;
+      line-height: 1.75;
+    }
+
+    .cta-phone-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: var(--navy);
+      color: var(--cream);
+      font-family: var(--serif-display);
+      font-size: 1.6rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      padding: 1.1rem 2.8rem;
+      text-decoration: none;
+      border-radius: 2px;
+      transition: background 0.2s, transform 0.15s;
+      box-shadow: 0 8px 30px rgba(22,32,56,0.3);
+    }
+    .cta-phone-link:hover {
+      background: var(--navy-mid);
+      transform: translateY(-2px);
+    }
+    .cta-note {
+      margin-top: 1.5rem;
+      font-size: 0.8rem;
+      color: rgba(22,32,56,0.55);
+      letter-spacing: 0.05em;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--navy);
+      color: rgba(244,237,224,0.5);
+      padding: 3rem;
+    }
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 3rem;
+    }
+
+    .footer-brand {
+      font-family: var(--serif-display);
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--cream);
+      margin-bottom: 0.4rem;
+    }
+    .footer-brand-sub {
+      font-family: var(--serif-display);
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+    footer p {
+      font-size: 0.8rem;
+      line-height: 1.75;
+      color: rgba(244,237,224,0.45);
+      max-width: 320px;
+    }
+    .footer-col h4 {
+      font-family: var(--serif-display);
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.2rem;
+    }
+    .footer-col ul {
+      list-style: none;
+    }
+    .footer-col ul li {
+      margin-bottom: 0.6rem;
+      font-size: 0.82rem;
+      color: rgba(244,237,224,0.5);
+      line-height: 1.5;
+    }
+    .footer-col ul li a {
+      color: rgba(244,237,224,0.5);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .footer-col ul li a:hover { color: var(--gold-lt); }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 2.5rem auto 0;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(244,237,224,0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .footer-bottom p {
+      font-size: 0.72rem;
+      color: rgba(244,237,224,0.3);
+      max-width: none;
+    }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(22px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      nav { padding: 0 1.5rem; }
+      .nav-links { display: none; }
+      .hero-inner { padding: 0 1.5rem; }
+      .section-inner { padding: 0 1.5rem; }
+      .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .practice-grid { grid-template-columns: 1fr; }
+      .practice-card.featured-large { grid-column: span 1; }
+      .why-grid { grid-template-columns: 1fr 1fr; }
+      .oc-inner { grid-template-columns: 1fr; gap: 2.5rem; padding: 0 1.5rem; }
+      .courts-grid { grid-template-columns: 1fr 1fr; }
+      .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
+      #cta { padding: 4rem 1.5rem; }
+      footer { padding: 2.5rem 1.5rem; }
+      .footer-bottom { padding: 1.5rem 0 0; flex-direction: column; align-items: flex-start; }
+    }
+
+    @media (max-width: 600px) {
+      .why-grid { grid-template-columns: 1fr; }
+      .courts-grid { grid-template-columns: 1fr; }
+      .trust-inner { justify-content: center; }
+      .trust-sep { display: none; }
+      .hero-ctas { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════ NAV ══════════ -->
+<nav aria-label="Primary navigation">
+  <a href="#hero" class="nav-brand">
+    Harrison T. Barrow III
+    <span>Attorney at Law, PC</span>
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="#about">About</a></li>
+    <li><a href="#practice">Practice Areas</a></li>
+    <li><a href="#why">Why Harrison</a></li>
+    <li><a href="#service-area">Service Area</a></li>
+    <li>
+      <a href="tel:5089451400" class="nav-cta" aria-label="Call Harrison Barrow at 508-945-1400">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        508-945-1400
+      </a>
+    </li>
+  </ul>
+</nav>
+
+<!-- ══════════ HERO ══════════ -->
+<section id="hero" aria-label="Introduction">
+  <div class="hero-inner">
+    <p class="hero-eyebrow">Cape Cod &amp; Southeast Massachusetts</p>
+    <h1 class="hero-name">
+      Harrison T. <strong>Barrow III</strong>
+    </h1>
+    <p class="hero-tagline">When the Stakes Are Highest, Experience Is Everything.</p>
+    <div class="hero-divider"></div>
+    <p class="hero-subtext">
+      A third-generation attorney and second-generation Massachusetts criminal defense lawyer, serving clients across Barnstable County, Cape Cod, and Southeast Massachusetts with over thirteen years of trial experience and a 90%+ success rate.
+    </p>
+    <div class="hero-ctas">
+      <a href="tel:5089451400" class="btn-primary" aria-label="Call for a free consultation">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call 508-945-1400
+      </a>
+      <a href="#practice" class="btn-secondary">See Practice Areas</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ TRUST BAR ══════════ -->
+<div id="trust" role="complementary" aria-label="Credentials at a glance">
+  <div class="trust-inner">
+    <div class="trust-item">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      Top 40 Under 40 &mdash; Criminal Defense
+    </div>
+    <div class="trust-sep" aria-hidden="true"></div>
+    <div class="trust-item">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      Top 100 in Criminal Defense &mdash; National Trial Lawyers
+    </div>
+    <div class="trust-sep" aria-hidden="true"></div>
+    <div class="trust-item">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+      First Justices Pro Bono Publico Award
+    </div>
+    <div class="trust-sep" aria-hidden="true"></div>
+    <div class="trust-item">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      90%+ Trial Success Rate
+    </div>
+    <div class="trust-sep" aria-hidden="true"></div>
+    <div class="trust-item">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      National Criminal Defense College Graduate
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ ABOUT ══════════ -->
+<section id="about" aria-label="About Harrison Barrow">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-photo-wrap reveal">
+        <div class="about-photo-frame" aria-label="Photo of Harrison T. Barrow III">
+          <!-- Replace the div below with an <img> tag pointing to your professional photo -->
+          <img src="images/harrison-barrow-attorney-cape-cod.jpg" alt="Harrison T. Barrow III, Cape Cod Criminal Defense Attorney" loading="eager" />
+        </div>
+      </div>
+
+      <div class="about-content">
+        <span class="section-label reveal">About</span>
+        <span class="gold-rule reveal"></span>
+        <h2 class="reveal">A Cape Cod Attorney<br /><em>Built for This Work</em></h2>
+        <p class="reveal" style="margin-top: 1.5rem;">
+          Harrison T. Barrow III is a Cape Cod criminal defense and civil litigation attorney with a trial success rate exceeding 90% across Superior and District Courts throughout Massachusetts. He grew up on Cape Cod, and his practice has always been rooted here. He is a third-generation attorney and a second-generation Massachusetts criminal defense lawyer, and that lineage is not incidental. It informs the seriousness with which he approaches every case.
+        </p>
+        <p class="reveal">
+          Harrison is currently Of Counsel to Princi Mills Law PC in Hyannis, one of Barnstable County's most established litigation firms. That affiliation lets him operate with the focus of a boutique criminal defense practice while drawing on the depth and resources of a firm with a decades-long track record on the Cape. He handles cases across Barnstable, Orleans, Plymouth, Nantucket, and Dukes County, and accepts matters in all Massachusetts courts.
+        </p>
+        <p class="reveal">
+          His practice centers on OUI and DUI defense, drug offenses from possession through felony trafficking, and serious criminal matters in both District and Superior Court. He also maintains an active civil litigation docket, including business disputes, construction matters, Chapter 93A claims, and probate and estate litigation. He represents clients from arraignment through trial and, when necessary, through appeal.
+        </p>
+        <p class="reveal">
+          Harrison is recognized by The National Trial Lawyers as a Top 40 Under 40 and a Top 100 criminal defense attorney. He is a recipient of the First Justices Pro Bono Publico Award, a graduate of the National Criminal Defense College, and an active member of the Barnstable Bar Advocates, the Massachusetts Bar Association, the National Association of Criminal Defense Lawyers, and the Massachusetts Association of Criminal Defense Lawyers. He is admitted to the U.S. District Court for the District of Massachusetts. Outside the courtroom, he volunteers as a mock trial coach for a local school and fosters rescue dogs.
+        </p>
+        <p class="reveal">
+          Harrison earned his J.D. from Chicago-Kent College of Law as a merit scholar, where he also received a certificate in criminal litigation, served as an associate editor of the Chicago-Kent Journal of International and Comparative Law, and attended the Summer Program in Law at Cambridge University. His undergraduate degree is from Harvard University Extension School. He began his career clerking at the Cook County Public Defender's Office, Homicide Task Force in Chicago.
+        </p>
+        <ul class="credential-list reveal" aria-label="Credentials and memberships">
+          <li>J.D., Chicago-Kent College of Law (Merit Scholar)</li>
+          <li>B.A., Harvard University Extension School</li>
+          <li>Cambridge University Summer Program in Law</li>
+          <li>National Criminal Defense College</li>
+          <li>Barnstable Bar Advocates</li>
+          <li>Massachusetts Bar Association</li>
+          <li>NACDL Member</li>
+          <li>MACDL Member</li>
+          <li>U.S. District Court, D. Massachusetts</li>
+          <li>BBO #679338</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ PRACTICE AREAS ══════════ -->
+<section id="practice" aria-label="Practice Areas">
+  <div class="section-inner">
+    <span class="section-label reveal">Practice Areas</span>
+    <span class="gold-rule reveal" style="background: var(--gold);"></span>
+    <h2 class="reveal">Serious Representation<br />for Serious Charges</h2>
+    <p class="section-intro reveal">
+      Criminal defense is the core of this practice. From arraignment through trial, Harrison fights to protect your rights, your record, and your future.
+    </p>
+
+    <div class="practice-grid">
+
+      <!-- FEATURED LARGE: OUI -->
+      <div class="practice-card featured-large reveal" aria-label="OUI Defense">
+        <div class="practice-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        </div>
+        <h3>OUI &amp; DUI Defense</h3>
+        <p>
+          An OUI charge in Massachusetts carries serious consequences: license suspension, mandatory programs, increased insurance rates, and the possibility of incarceration. Whether this is your first offense or a subsequent charge, the outcome of your case depends heavily on the quality of your defense. Harrison has built a practice around this area of law, with deep familiarity with the courts of Barnstable County and the procedural landscape of Massachusetts OUI cases. He evaluates every aspect of the stop, the field sobriety testing, the breathalyzer administration, and the charging decision to identify the strongest available defense.
+        </p>
+        <div class="practice-tags">
+          <span class="practice-tag">First Offense OUI</span>
+          <span class="practice-tag">Subsequent OUI</span>
+          <span class="practice-tag">Breathalyzer Challenges</span>
+          <span class="practice-tag">License Reinstatement</span>
+          <span class="practice-tag">24D Programs / CWOF</span>
+          <span class="practice-tag">Hardship Licenses</span>
+        </div>
+      </div>
+
+      <!-- Drug Crimes -->
+      <div class="practice-card featured reveal" aria-label="Drug Offense Defense">
+        <div class="practice-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <h3>Drug Offense Defense</h3>
+        <p>
+          From simple possession to felony trafficking charges, drug cases require an attorney who understands both the science of the prosecution's evidence and the law of search and seizure. Suppression motions, chain-of-custody challenges, and thorough investigation of the facts can be the difference between conviction and dismissal.
+        </p>
+        <div class="practice-tags">
+          <span class="practice-tag">Trafficking</span>
+          <span class="practice-tag">Possession</span>
+          <span class="practice-tag">Distribution</span>
+          <span class="practice-tag">Suppression Motions</span>
+        </div>
+      </div>
+
+      <!-- Other Criminal -->
+      <div class="practice-card reveal" aria-label="General Criminal Defense">
+        <div class="practice-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>Criminal Defense</h3>
+        <p>
+          Assault, violations of probation, restraining orders, firearm offenses, and more. Harrison represents clients at arraignment, bail hearings, pretrial conferences, and through trial in both District and Superior Court.
+        </p>
+        <div class="practice-tags">
+          <span class="practice-tag">Assault &amp; Battery</span>
+          <span class="practice-tag">Probation Violations</span>
+          <span class="practice-tag">Firearms Offenses</span>
+          <span class="practice-tag">Bail Arguments</span>
+        </div>
+      </div>
+
+      <!-- Civil Litigation -->
+      <div class="practice-card reveal" aria-label="Civil Litigation">
+        <div class="practice-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        </div>
+        <h3>Civil Litigation</h3>
+        <p>
+          Harrison handles a range of civil matters, including business disputes, construction and mechanic's lien matters, Chapter 93A consumer protection claims, and corporate dissolution proceedings.
+        </p>
+        <div class="practice-tags">
+          <span class="practice-tag">Business Disputes</span>
+          <span class="practice-tag">Chapter 93A</span>
+          <span class="practice-tag">Construction</span>
+          <span class="practice-tag">Corporate Dissolution</span>
+        </div>
+      </div>
+
+      <!-- Probate -->
+      <div class="practice-card reveal" aria-label="Probate and Estate Matters">
+        <div class="practice-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h3>Probate &amp; Estate Matters</h3>
+        <p>
+          Probate and estate disputes require careful attention to both legal procedure and family dynamics. Harrison represents clients in contested estate proceedings, trust matters, spousal claims, and related litigation.
+        </p>
+        <div class="practice-tags">
+          <span class="practice-tag">Estate Disputes</span>
+          <span class="practice-tag">Trust Litigation</span>
+          <span class="practice-tag">Spousal Claims</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ WHY HARRISON ══════════ -->
+<section id="why" aria-label="Why Choose Harrison Barrow">
+  <div class="section-inner">
+    <span class="section-label reveal">Why Harrison</span>
+    <span class="gold-rule reveal"></span>
+    <h2 class="reveal">What Sets This Practice Apart</h2>
+
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-stat">90%+</div>
+        <div class="why-label">Trial Success Rate</div>
+        <p class="why-desc">Earned across Superior and District Courts throughout Massachusetts over more than thirteen years of active trial practice.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-stat">13+</div>
+        <div class="why-label">Years of Trial Experience</div>
+        <p class="why-desc">Harrison's practice has always been trial-focused. He is comfortable in front of a jury and knows the Cape Cod courts intimately.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-stat">3rd</div>
+        <div class="why-label">Generation Attorney</div>
+        <p class="why-desc">His family's legal tradition runs deep. Raised on Cape Cod, Harrison understands this community in ways that only come with roots here.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-stat">Local</div>
+        <div class="why-label">Cape Cod Knowledge</div>
+        <p class="why-desc">From Barnstable District Court to Nantucket Superior Court, Harrison knows the judges, the prosecutors, and the procedures.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ OF COUNSEL ══════════ -->
+<section id="of-counsel" aria-label="Of Counsel at Princi Mills Law PC">
+  <div class="oc-inner">
+    <div>
+      <span class="section-label reveal">Affiliation</span>
+      <span class="gold-rule reveal" style="background: var(--gold);"></span>
+      <h2 class="reveal">Of Counsel to<br />Princi Mills Law PC</h2>
+      <p class="reveal">
+        Harrison is proud to serve as Of Counsel to Princi Mills Law PC, one of Cape Cod's most established and respected law firms. Founded by long-time colleagues Michael J. Princi and Robert F. Mills, the firm brings over a century of combined legal experience to clients across the region.
+      </p>
+      <p class="reveal">
+        This relationship is genuinely exciting. It allows Harrison to deliver the focused, personal attention of a boutique criminal defense practice while drawing on the resources, relationships, and collaborative depth of one of Barnstable County's premier litigation firms. For clients, it means you are never working with someone in isolation.
+      </p>
+      <p class="reveal">
+        Whether your matter requires criminal defense, civil litigation expertise, or coordination across both, Harrison's affiliation with Princi Mills ensures the right resources are available when it matters most.
+      </p>
+    </div>
+    <div class="oc-card reveal">
+      <div class="oc-card-logo">Princi Mills Law PC</div>
+      <div class="oc-card-sub">Cape Cod's Trusted Litigation Firm</div>
+      <p>Located at 300 Barnstable Road, Hyannis, Princi Mills has served the legal needs of Cape Cod residents for decades. The firm's attorneys have a long track record of results in personal injury, civil litigation, real estate, probate, and business matters.</p>
+      <a href="https://www.princimills.com" target="_blank" rel="noopener noreferrer">Visit Princi Mills Law PC &#8599;</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ SERVICE AREA ══════════ -->
+<section id="service-area" aria-label="Service Area">
+  <div class="section-inner">
+    <span class="section-label reveal">Service Area</span>
+    <span class="gold-rule reveal"></span>
+    <h2 class="reveal">Serving Cape Cod &amp; Southeast Massachusetts</h2>
+    <p class="section-intro reveal">
+      Harrison accepts cases in all Massachusetts counties. His primary focus is Barnstable County and the courts of Cape Cod, where he is a known and respected presence.
+    </p>
+    <div class="courts-grid">
+      <div class="court-item reveal">
+        <div class="court-name">Barnstable Superior Court</div>
+        <div class="court-note">Felony trials, civil litigation, major criminal matters</div>
+      </div>
+      <div class="court-item reveal">
+        <div class="court-name">Barnstable District Court</div>
+        <div class="court-note">OUI, misdemeanors, arraignments, pretrial hearings</div>
+      </div>
+      <div class="court-item reveal">
+        <div class="court-name">Orleans District Court</div>
+        <div class="court-note">Lower Cape criminal and civil matters</div>
+      </div>
+      <div class="court-item reveal">
+        <div class="court-name">Nantucket Superior &amp; District Courts</div>
+        <div class="court-note">Full range of criminal and civil representation</div>
+      </div>
+      <div class="court-item reveal">
+        <div class="court-name">Dukes County (Martha's Vineyard)</div>
+        <div class="court-note">Criminal defense and civil matters</div>
+      </div>
+      <div class="court-item reveal">
+        <div class="court-name">Plymouth Superior Court</div>
+        <div class="court-note">Felony matters, Southeast Massachusetts</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CTA ══════════ -->
+<section id="cta" aria-label="Contact Harrison Barrow">
+  <span class="section-label">Get in Touch</span>
+  <h2><strong>Your First Call</strong><br />Costs Nothing.</h2>
+  <p>
+    A criminal charge moves quickly. The earlier you have experienced counsel, the more options you have. Call today to speak directly with Harrison.
+  </p>
+  <a href="tel:5089451400" class="cta-phone-link" aria-label="Call Harrison Barrow at 508-945-1400">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    508-945-1400
+  </a>
+  <p class="cta-note">Available for urgent criminal matters. Serving all of Cape Cod and Southeast Massachusetts.</p>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">Harrison T. Barrow III</div>
+      <div class="footer-brand-sub">Attorney at Law, PC &nbsp;|&nbsp; BBO #679338</div>
+      <p>
+        A criminal defense and civil litigation practice serving Cape Cod, Barnstable County, and Southeast Massachusetts. Of Counsel to Princi Mills Law PC, 300 Barnstable Road, Hyannis, MA.
+      </p>
+    </div>
+    <div class="footer-col">
+      <h4>Practice Areas</h4>
+      <ul>
+        <li><a href="#practice">OUI &amp; DUI Defense</a></li>
+        <li><a href="#practice">Drug Offense Defense</a></li>
+        <li><a href="#practice">Criminal Defense</a></li>
+        <li><a href="#practice">Civil Litigation</a></li>
+        <li><a href="#practice">Probate &amp; Estate Matters</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:5089451400">508-945-1400</a></li>
+        <li>Barnstable County, MA</li>
+        <li>Cape Cod &amp; Southeast Mass.</li>
+        <li style="margin-top: 0.75rem;"><a href="https://www.princimills.com" target="_blank" rel="noopener noreferrer">Princi Mills Law PC &#8599;</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 Harrison T. Barrow III, Attorney at Law, PC. All rights reserved.</p>
+    <p>Attorney Advertising. Prior results do not guarantee a similar outcome.</p>
+  </div>
+</footer>
+
+<script>
+  // Scroll-based reveal animation
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          // Stagger siblings
+          const siblings = Array.from(entry.target.parentElement.querySelectorAll('.reveal'));
+          const idx = siblings.indexOf(entry.target);
+          setTimeout(() => {
+            entry.target.classList.add('visible');
+          }, idx * 80);
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+  );
+  reveals.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
